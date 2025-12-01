@@ -1,0 +1,13 @@
+{
+  "features": [
+    "TOTAL",
+    "SOBRESTOCK_PCT",
+    "PROB_STOCK_PCT",
+    "DISPO",
+    "PROB_STOCK_PCT_lag1",
+    "PROB_STOCK_PCT_diff1",
+    "PROB_STOCK_PCT_ma3",
+    "MES"
+  ],
+  "target": "risk_venc_proxy_next"
+}

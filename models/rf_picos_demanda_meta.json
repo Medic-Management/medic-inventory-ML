@@ -1,0 +1,13 @@
+{
+  "features": [
+    "TOTAL",
+    "DESABASTECIDOX",
+    "SUBSTOCKX",
+    "DISPO",
+    "PROB_STOCK_PCT",
+    "PROB_STOCK_PCT_lag1",
+    "PROB_STOCK_PCT_diff1",
+    "PROB_STOCK_PCT_ma3",
+    "MES"
+  ]
+}
